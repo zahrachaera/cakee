@@ -1,0 +1,56 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background-color: #f7e7e7;
+    color: #444;
+}
+
+h1 {
+    color: #d14167;
+    font-size: 2.5em;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+canvas {
+    border: 3px solid #d14167;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.score-container {
+    margin-top: 15px;
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #d14167;
+}
+
+#startButton {
+    padding: 10px 20px;
+    font-size: 1.2em;
+    font-family: inherit;
+    cursor: pointer;
+    background-color: #d14167;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 4px #b13554;
+    transition: all 0.2s;
+}
+
+#startButton:hover {
+    background-color: #b13554;
+}
+
+#startButton:active {
+    box-shadow: 0 2px #9c2e4b;
+    transform: translateY(2px);
+}
+
+.controls {
+    margin-top: 20px;
+}
